@@ -227,9 +227,6 @@ pnpm run preview:comprehensive
 
 # Install dependencies
 pnpm install
-
-# Test
-pnpm test
 ```
 
 ## The MDD Philosophy

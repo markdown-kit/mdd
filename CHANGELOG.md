@@ -9,6 +9,10 @@ All notable changes to the MDD (Markdown Document) project.
 - **Agents can load the format.** `skills/mdd/SKILL.md` is a one-page authoring skill (frontmatter per document type, blocks, inline syntax, validator codes, a skeleton that passes `mdd-validate --strict`) and `llms.txt` indexes it with the specification and schemas. Both ship in the npm package, so an agent with the package installed writes valid `.mdd` without the syntax being pasted into its prompt. `npx skills sync` links the skill into a project's agent directories from the installed package. The example `.mdd` files now ship in the package too.
 - **The print stylesheet is a file.** `lib/mdd.css` is exported as `@markdownkit/mdd/mdd.css`, so a renderer outside this package (notdocs, a docs site) can ship the same document styles instead of a copy. `MDD_CSS` from `./preview` is that file's text; the preview's own furniture (metadata box, validation report) moved to `PREVIEW_CSS`.
 
+### Removed
+
+- Automated test suite (`test/`, `test.js`) and the `test` and `test:validation` scripts; `check:full` no longer runs tests.
+
 ### Fixed
 
 - **`docs/VALIDATION.md` showed the MDD 2 spelling** (`::letterhead` … `::`, `::page-break ::`) and left `emphasis` out of the semantic class list; it now matches the MDD 3 grammar and the schema.

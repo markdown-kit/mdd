@@ -32,9 +32,6 @@ pnpm run preview:comprehensive
 
 # Install dependencies
 pnpm install
-
-# Run tests
-pnpm test
 ```
 
 ## Architecture Overview
@@ -79,8 +76,6 @@ mdd/
 ├── docs/                              # Documentation
 │   ├── BUSINESS-DOCUMENTS.md
 │   └── MDD-PREVIEW.md
-├── test/                              # Test suite
-│   └── validation-tests.js
 ├── preview.js                         # HTML preview generator
 ├── mdd-validate.js                    # CLI validation tool
 ├── index.js                           # Package entry point

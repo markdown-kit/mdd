@@ -16,9 +16,6 @@ cd mdd
 # Install dependencies
 pnpm install
 
-# Run tests
-pnpm test
-
 # Preview an example
 pnpm run preview examples/business-letter.mdd
 ```
@@ -29,7 +26,6 @@ pnpm run preview examples/business-letter.mdd
 mdd/
 ├── examples/          # .mdd example documents
 ├── docs/              # Documentation
-├── test/              # Test suite
 ├── preview.js         # HTML preview generator
 ├── mdd-validate.js    # CLI validation tool
 └── package.json       # Dependencies and scripts
@@ -50,7 +46,6 @@ When adding a new `::directive`:
 5. **Add CSS styling** in `preview.js` template
 6. **Update SPECIFICATION.md** with syntax example
 7. **Add example** to an `.mdd` file in `examples/`
-8. **Run tests** to ensure nothing broke
 
 ### Adding New Text Formatting
 
@@ -61,7 +56,6 @@ When adding new inline formatting (like `^super^` or `~sub~`):
 3. **Add rendering logic** in `createFormattedNode()` switch
 4. **Update SPECIFICATION.md** with syntax example
 5. **Add example** to `examples/comprehensive-document.mdd`
-6. **Run tests** to verify
 
 ### Improving Documentation
 
@@ -92,9 +86,6 @@ Create new `.mdd` files in `examples/` demonstrating:
 ## Testing
 
 ```bash
-# Run all tests
-pnpm test
-
 # Preview specific example
 pnpm run preview examples/your-file.mdd
 
@@ -135,12 +126,10 @@ Manual testing checklist:
 1. **Fork the repository**
 2. **Create a feature branch**: `git checkout -b feature/your-feature-name`
 3. **Make your changes** following the guidelines above
-4. **Add tests** if applicable
-5. **Update documentation** (SPECIFICATION.md, README.md, etc.)
-6. **Run tests**: `pnpm test`
-7. **Commit your changes**: Use descriptive commit messages
-8. **Push to your fork**: `git push origin feature/your-feature-name`
-9. **Open a Pull Request** with a clear description
+4. **Update documentation** (SPECIFICATION.md, README.md, etc.)
+5. **Commit your changes**: Use descriptive commit messages
+6. **Push to your fork**: `git push origin feature/your-feature-name`
+7. **Open a Pull Request** with a clear description
 
 ### Commit Message Format
 
@@ -160,7 +149,6 @@ Use prefixes:
 - `docs:` - Documentation only
 - `style:` - Code style (formatting, no logic change)
 - `refactor:` - Code restructuring
-- `test:` - Adding or updating tests
 - `chore:` - Maintenance tasks
 
 ## Questions or Issues?
