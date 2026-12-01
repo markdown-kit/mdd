@@ -466,15 +466,15 @@ Current status: Core syntax working, HTML preview functional
 
 ## Key Files Reference
 
-| File                                       | Purpose                              |
-| ------------------------------------------ | ------------------------------------ |
-| `preview.js`                               | Main entry point, HTML generator     |
-| `mdd-validate.js`                          | CLI validation tool                  |
-| `@markdownkit/remark-mdd` (npm)            | Plugins, schemas, types, validation  |
-| `SPECIFICATION.md`                         | Complete MDD syntax spec             |
-| `README.md`                                | User-facing guide                    |
-| `CLAUDE.md`                                | AI assistant context                 |
-| `examples/*.mdd`                           | Working examples                     |
+| File                            | Purpose                             |
+| ------------------------------- | ----------------------------------- |
+| `preview.js`                    | Main entry point, HTML generator    |
+| `mdd-validate.js`               | CLI validation tool                 |
+| `@markdownkit/remark-mdd` (npm) | Plugins, schemas, types, validation |
+| `SPECIFICATION.md`              | Complete MDD syntax spec            |
+| `README.md`                     | User-facing guide                   |
+| `CLAUDE.md`                     | AI assistant context                |
+| `examples/*.mdd`                | Working examples                    |
 
 ## Quick Troubleshooting Checklist
 
